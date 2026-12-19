@@ -1,0 +1,67 @@
+DRAGON WARRIOR VII (PlayStation) - TRADUCAO PT-BR v1.0
+=====================================================
+
+Traducao completa para portugues do Brasil dos dois discos da versao americana
+(Dragon Warrior VII, SLUS-01206 / SLUS-01346). Os nomes seguem a versao de PS1.
+
+Traduzido por ZoomieBRA.
+Mais projetos: https://github.com/zoomiebra?tab=projects
+
+Conteudo traduzido
+------------------
+- Todos os dialogos do jogo (2.157 blocos de texto, cerca de 45 mil falas).
+- Mensagens de batalha (ataques, magias, estados, vitoria, piadas do Bufao).
+- Menus, itens, magias, sistema, lojas, igreja, banco, cassino, pousada,
+  Templo de Dharma, Rei das Medalhas, Ranking, Deusa dos Nomes e a cidade dos
+  imigrantes.
+- Fonte com acentos, cedilha e til.
+- Legendas em portugues no video de abertura.
+- Classes (Guerreiro, Mago, Clerigo, Sabio...) e magias e tecnicas (Cura,
+  MegaCura, Retorno, Saida, Chama...) traduzidas nos menus e nas falas.
+- Ficam em ingles de proposito: nomes de monstros, alguns nomes de lugares
+  abreviados (como na versao de PS1) e os menus de depuracao, que nao aparecem
+  no jogo normal.
+
+Arquivos
+--------
+  Dragon Warrior VII PT-BR v1.0 (Disc 1).ppf   patch do disco 1
+  Dragon Warrior VII PT-BR v1.0 (Disc 2).ppf   patch do disco 2
+
+Imagens necessarias (formato BIN/CUE, MODE2/2352, uma faixa)
+-----------------------------------------------------------
+Disco 1: Dragon Warrior VII (USA) (Disc 1).bin
+  tamanho 711.567.024 bytes
+  CRC32   64367925
+  MD5     aeb42bf45abde4716bf833f00ecc5325
+  SHA-1   56f04f8c54f8620ae608210bd35c7dc94d8d9559
+
+Disco 2: Dragon Warrior VII (USA) (Disc 2).bin
+  tamanho 676.816.224 bytes
+  CRC32   3042529C
+  MD5     a13e25195198ee4a7380cff18cbac411
+  SHA-1   578fb7911990ff95ca43bc8f3f57f0f04d3f9ef4
+
+O patch confere a imagem antes de aplicar. Se der erro de imagem errada, confira
+o CRC32 acima.
+
+Como aplicar
+------------
+Os patches estao no formato PPF 3.0.
+1. Faca uma copia de seguranca dos .bin originais.
+2. Aplique cada patch no .bin do seu disco com um aplicador de PPF, por exemplo:
+   - PPF-O-Matic (Windows), ou
+   - ROM Patcher JS (no navegador: escolha o .bin e o .ppf, depois "Apply patch").
+3. Use o .cue original apontando para o .bin com o patch aplicado.
+
+Resultado esperado (SHA-256 do .bin com o patch):
+  Disco 1: A682E42E57561514A595B2B6D5D27631CECFF078F2D04205818814E724FFE535
+  Disco 2: 1A2E46A17A61E77E54D499B7B750F2F2FD851D39D52D8ED073584F340F0F9B5B
+
+Saves
+-----
+Os saves de cartao de memoria da versao em ingles devem continuar funcionando
+(o patch so muda textos, fonte e ponteiros de texto). Save states de emulador
+feitos antes do patch podem mostrar texto misturado ou travar; prefira carregar
+pelo cartao de memoria.
+
+Testado no DuckStation.
