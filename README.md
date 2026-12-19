@@ -51,7 +51,7 @@ A revisão em jogo não é total: o jogo ainda não foi zerado com a tradução.
 ## Créditos
 
 - **ZoomieBRA**: tradução, revisão e testes. Mais projetos: https://github.com/zoomiebra?tab=projects
-- Agradecimentos: Stenzek e colaboradores (DuckStation).
+
 
 O conteúdo próprio deste repositório está sob a licença MIT. Dragon Warrior VII e todo o seu conteúdo pertencem à Square Enix. Esta é uma tradução de fã, sem fins lucrativos e sem relação com a Square Enix.
 
